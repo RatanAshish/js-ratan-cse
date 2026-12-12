@@ -2,7 +2,7 @@
 //objects.create
 
 //objects literals
-
+   //  ||below are
 const mySym= Symbol("key1") //symbol
 
 const JsUser= {
